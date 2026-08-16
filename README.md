@@ -1,6 +1,4 @@
-<div align="center">
-  <img width="100%" alt="Build with AI Bootcamp Kolkata" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-  <h1>Sovereign Financial - AI Expenses Tracker</h1>
+<h1>Sovereign Financial - AI Expenses Tracker</h1>
   <p><em>Built during the live workshop session at <strong>Build with AI Bootcamp Kolkata</strong></em></p>
 </div>
 
