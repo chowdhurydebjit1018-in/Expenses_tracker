@@ -1,0 +1,6 @@
+{
+  "name": "Sovereign Financial",
+  "description": "Sophisticated wealth management, budget foundation onboarding, smart financial suggestions, and real-time transaction activity tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
